@@ -1,0 +1,10 @@
+<!-- //DRY Concept:Don't Repeat Yourself   -->
+<!-- # so we don't everytime rerwite the same code of the html we just extends it 
+-->
+{% extends "home.html"  %}
+
+<!-- now we want to change the title with About Us Page 
+ we just rerwite the blokcs but inside of it we write whatever we want-->
+
+ <!-- its called TEMPLATE INHERITANT -->
+  {% block title %} <h1> About Us Page </h1> {% endblock  %}
